@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nikhil Singh Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Welcome Page */
+        .welcome {
+            background: linear-gradient(to right, #3498db, #2c3e50);
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Animation */
+        .welcome h1 {
+            font-size: 40px;
+            opacity: 0;
+            animation: fadeIn 3s forwards;
+        }
+
+        .welcome p {
+            opacity: 0;
+            animation: fadeIn 5s forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .welcome button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .welcome button:hover {
+            background-color: yellow;
+        }
+
+        /* Main Website */
+        .main {
+            display: none;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        .hero {
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .about, .skills {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #ecf0f1;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .contact {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .skills {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .welcome h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Welcome Page -->
+    <section class="welcome" id="welcomePage">
+        <h1>Welcome to Nikhil Singh Website</h1>
+        <p>This is my personal student portfolio</p>
+        <button onclick="enterSite()">Enter Website</button>
+    </section>
+
+    <!-- Main Website -->
+    <div class="main" id="mainWebsite">
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <section class="hero">
+            <h1>Hello, I am Nikhil Singh</h1>
+            <p>I am currently learning Web Development.</p>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <p>
+                My name is Nikhil Singh.  
+                I am a passionate student and currently pursuing my graduation.  
+                I am learning HTML, CSS and JavaScript to become a Web Developer.
+            </p>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="card">
+                <h3>HTML</h3>
+                <p>Creating structure of websites</p>
+            </div>
+
+            <div class="card">
+                <h3>CSS</h3>
+                <p>Styling and designing web pages</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Adding functionality and interactivity</p>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: nikhil@email.com</p>
+            <p>Phone: +91 9876543210</p>
+        </section>
+
+    </div>
+
+    <script>
+        function enterSite() {
+            document.getElementById("welcomePage").style.display = "none";
+            document.getElementById("mainWebsite").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
